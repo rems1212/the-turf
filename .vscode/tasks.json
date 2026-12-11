@@ -9,7 +9,33 @@
 				"run",
 				"dev"
 			],
+			"options": {
+				"cwd": "${workspaceFolder}/frontend"
+			},
 			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Express backend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}/backend"
+			},
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run frontend and backend",
+			"dependsOn": [
+				"Run Vite development server",
+				"Run Express backend"
+			],
+			"dependsOrder": "parallel",
 			"problemMatcher": []
 		}
 	]
